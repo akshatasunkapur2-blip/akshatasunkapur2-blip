@@ -39,18 +39,6 @@
 
 ---
 
-## 🚀 Featured Projects
-
-Here are some projects I am exploring and building:
-
-| Project | Description |
-|---|---|
-| CampusConnect | Student opportunity and campus platform |
-| MediScan AI | AI-assisted preliminary health screening |
-| Form Filling Assistant | AI-based guidance for understanding forms |
-
----
-
 ## 📈 GitHub Statistics
 
 <p align="center">
