@@ -51,21 +51,14 @@
 </p>
 
 ---
-
 ## 🌐 Connect With Me
 
 <p align="left">
   <a href="https://github.com/sanjanabijapur97-boop">
     <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" />
   </a>
-</p>
 
----
-
-<h3 align="center">
-  💙 Keep Learning | Keep Building | Keep Growing
-</h3>
-
-<p align="center">
-  ⭐ Thanks for visiting my profile!
+  <a href="https://www.linkedin.com/in/akshata-sunkapur-266a49385">
+    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" />
+  </a>
 </p>
