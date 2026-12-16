@@ -42,12 +42,12 @@
 ## 📈 GitHub Statistics
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=sanjanabijapur97-boop&show_icons=true&theme=tokyonight&hide_border=true" height="165" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=sanjanabijapur97-boop&layout=compact&theme=tokyonight&hide_border=true" height="165" />
+  <img src="https://github-readme-stats.vercel.app/api?username=akshatasunkapur2-blip&show_icons=true&theme=tokyonight&hide_border=true" height="165" />
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=akshatasunkapur2-blip&layout=compact&theme=tokyonight&hide_border=true" height="165" />
 </p>
 
 <p align="center">
-  <img src="https://streak-stats.demolab.com?user=sanjanabijapur97-boop&theme=tokyonight&hide_border=true" />
+  <img src="https://streak-stats.demolab.com?user=akshatasunkapur2-blip&theme=tokyonight&hide_border=true" />
 </p>
 
 ---
